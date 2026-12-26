@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SNAPBOOTH</string>
+    <string name="title_activity_main">SNAPBOOTH</string>
+    <string name="package_name">je.site.artiststudio.snapbooth</string>
+    <string name="custom_url_scheme">je.site.artiststudio.snapbooth</string>
+</resources>

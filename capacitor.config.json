@@ -1,0 +1,38 @@
+{
+  "appId": "je.site.artiststudio.snapbooth",
+  "appName": "SNAPBOOTH",
+  "webDir": "www",
+  "server": {
+    "url": "https://artiststudio.site.je/",
+    "cleartext": false,
+    "allowNavigation": [
+      "artiststudio.site.je",
+      "*.artiststudio.site.je",
+      "cdn.jsdelivr.net",
+      "storage.googleapis.com",
+      "fonts.googleapis.com",
+      "fonts.gstatic.com"
+    ]
+  },
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "backgroundColor": "#FFF5F9"
+  },
+  "ios": {
+    "contentInset": "automatic",
+    "backgroundColor": "#FFF5F9"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1600,
+      "backgroundColor": "#FFF5F9",
+      "showSpinner": true,
+      "spinnerColor": "#F07CA4"
+    },
+    "StatusBar": {
+      "backgroundColor": "#FFF8FB",
+      "style": "LIGHT"
+    }
+  }
+}
