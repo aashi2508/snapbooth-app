@@ -3,7 +3,6 @@
   "appName": "SNAPBOOTH",
   "webDir": "www",
   "server": {
-    "url": "https://artiststudio.site.je/",
     "cleartext": false,
     "allowNavigation": [
       "artiststudio.site.je",
@@ -25,10 +24,9 @@
   },
   "plugins": {
     "SplashScreen": {
-      "launchShowDuration": 1600,
+      "launchShowDuration": 900,
       "backgroundColor": "#FFF5F9",
-      "showSpinner": true,
-      "spinnerColor": "#F07CA4"
+      "showSpinner": false
     },
     "StatusBar": {
       "backgroundColor": "#FFF8FB",
