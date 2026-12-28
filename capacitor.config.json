@@ -8,6 +8,7 @@
       "artiststudio.site.je",
       "*.artiststudio.site.je",
       "cdn.jsdelivr.net",
+      "cdnjs.cloudflare.com",
       "storage.googleapis.com",
       "fonts.googleapis.com",
       "fonts.gstatic.com"

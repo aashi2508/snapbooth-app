@@ -224,7 +224,7 @@
 
     <div class="onboard-bottom">
       <div class="dots" id="slideDots">
-        <i class="active"></i><i></i><i></i>
+        <i class="active"></i><i></i><i></i><i></i>
       </div>
       <button type="button" class="cta-btn" id="nextBtn">Next</button>
     </div>
@@ -242,23 +242,28 @@
 
   <script>
     const APP_URL = 'https://artiststudio.site.je/';
-    const SEEN_KEY = 'sb_onboarding_done_v1';
+    const SEEN_KEY = 'sb_onboarding_done_v2';
 
     const slides = [
       {
         emoji: '📸',
-        title: 'Cute Photo Strips',
-        text: 'Capture 1 to 8 candid frames with countdown timer, flash, shutter sound & instant single-shot retake.'
+        title: 'Cute Strips & Boomerang',
+        text: 'Capture 1 to 8 frames, record video clips & Boomerangs with countdown timer, flash & instant retake.'
       },
       {
         emoji: '🦋',
-        title: 'Face-Tracked Fun Filters',
+        title: 'Face-Tracked AR Filters',
         text: 'Try Butterflies, Bunny, Kitty & Puppy filters that follow your face and head tilt in real time!'
       },
       {
-        emoji: '🎞️',
-        title: 'Duplicate, Story & Print',
-        text: 'Print 2× or 4× identical strips for friends, export Instagram Stories (9:16) & print at 300 DPI.'
+        emoji: '💞',
+        title: 'Long Distance 2-Phone Strips',
+        text: 'Send a private invite link to your partner or bestie so you both snap from different cities into one strip!'
+      },
+      {
+        emoji: '📒',
+        title: 'Scrapbook & Event Mode',
+        text: 'Create multi-page Polaroid scrapbooks with PDF export, or launch branded Event Booth kiosks.'
       }
     ];
 
@@ -312,6 +317,10 @@
     document.getElementById('skipBtn').addEventListener('click', () => {
       try { localStorage.setItem(SEEN_KEY, '1'); } catch (e) {}
       launchApp();
+    });
+
+    window.addEventListener('online', () => {
+      if (!offlineEl.classList.contains('hidden')) launchApp();
     });
 
     // Boot sequence
