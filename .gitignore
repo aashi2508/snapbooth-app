@@ -6,3 +6,8 @@ android/local.properties
 *.apk
 *.aab
 .DS_Store
+
+# Release signing secrets (never commit!)
+android/keystore.properties
+*.jks
+*.keystore
